@@ -7,6 +7,7 @@
 
 ## 3. Блок-схема и код
 Блок-схема работы 13
+![Блок-схема работы 13]()
 ```c
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
