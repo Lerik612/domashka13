@@ -7,7 +7,7 @@
 
 ## 3. Блок-схема и код
 Блок-схема работы 13
-![Блок-схема работы 13]()
+![Блок-схема работы 13](https://github.com/Lerik612/domashka13/blob/master/диаграмма.jpg)
 ```c
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
